@@ -1,7 +1,7 @@
 Package: dblog
 Title: Logging for DBI
-Version: 0.0.0.9053
-Date: 2026-11-28
+Version: 0.0.0.9054
+Date: 2026-12-03
 Authors@R: 
     person("Kirill", "Müller", , "krlmlr+r@mailbox.org", role = c("aut", "cre"),
            comment = c(ORCID = "0000-0002-1416-3412"))
