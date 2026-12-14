@@ -5,3 +5,4 @@
 ^\.github$
 ^\.ccache$
 ^index\.md$
+^_pkgdown\.yml$
