@@ -1,5 +1,12 @@
 <!-- NEWS.md is maintained by https://fledge.cynkra.com, contributors should not edit this file -->
 
+# dblog 0.0.0.9055
+
+## Continuous integration
+
+- Sync the workflows with cynkra/cynkratemplate (#55).
+
+
 # dblog 0.0.0.9054
 
 ## Chore
